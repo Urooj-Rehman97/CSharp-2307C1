@@ -1,0 +1,10 @@
+C:\Users\urooj\source\repos\Form Validations\Form Validations\bin\Debug\Form Validations.exe.config
+C:\Users\urooj\source\repos\Form Validations\Form Validations\bin\Debug\Form Validations.exe
+C:\Users\urooj\source\repos\Form Validations\Form Validations\bin\Debug\Form Validations.pdb
+C:\Users\urooj\source\repos\Form Validations\Form Validations\obj\Debug\Form Validations.csproj.AssemblyReference.cache
+C:\Users\urooj\source\repos\Form Validations\Form Validations\obj\Debug\Form_Validations.Form1.resources
+C:\Users\urooj\source\repos\Form Validations\Form Validations\obj\Debug\Form_Validations.Properties.Resources.resources
+C:\Users\urooj\source\repos\Form Validations\Form Validations\obj\Debug\Form Validations.csproj.GenerateResource.cache
+C:\Users\urooj\source\repos\Form Validations\Form Validations\obj\Debug\Form Validations.csproj.CoreCompileInputs.cache
+C:\Users\urooj\source\repos\Form Validations\Form Validations\obj\Debug\Form Validations.exe
+C:\Users\urooj\source\repos\Form Validations\Form Validations\obj\Debug\Form Validations.pdb

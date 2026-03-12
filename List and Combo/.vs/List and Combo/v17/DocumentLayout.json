@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\urooj\\Desktop\\C# (2307C1)\\List and Combo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FC8F12B-9DEA-4A60-A52F-DE238BB83491}|List and Combo\\List and Combo.csproj|c:\\users\\urooj\\desktop\\c# (2307c1)\\list and combo\\list and combo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1FC8F12B-9DEA-4A60-A52F-DE238BB83491}|List and Combo\\List and Combo.csproj|solutionrelative:list and combo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FC8F12B-9DEA-4A60-A52F-DE238BB83491}|List and Combo\\List and Combo.csproj|C:\\Users\\urooj\\Desktop\\C# (2307C1)\\List and Combo\\list and combo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FC8F12B-9DEA-4A60-A52F-DE238BB83491}|List and Combo\\List and Combo.csproj|solutionrelative:list and combo\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\C# (2307C1)\\List and Combo\\List and Combo\\Form1.cs",
+              "RelativeDocumentMoniker": "List and Combo\\Form1.cs",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\C# (2307C1)\\List and Combo\\List and Combo\\Form1.cs",
+              "RelativeToolTip": "List and Combo\\Form1.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwCQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T05:10:48.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\urooj\\Desktop\\C# (2307C1)\\List and Combo\\List and Combo\\Form1.cs",
+              "RelativeDocumentMoniker": "List and Combo\\Form1.cs",
+              "ToolTip": "C:\\Users\\urooj\\Desktop\\C# (2307C1)\\List and Combo\\List and Combo\\Form1.cs [Design]",
+              "RelativeToolTip": "List and Combo\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T05:10:48.812Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

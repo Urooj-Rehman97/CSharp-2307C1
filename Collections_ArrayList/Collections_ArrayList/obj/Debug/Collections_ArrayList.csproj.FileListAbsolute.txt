@@ -1,0 +1,7 @@
+C:\Users\urooj\source\repos\Collections_ArrayList\Collections_ArrayList\bin\Debug\Collections_ArrayList.exe.config
+C:\Users\urooj\source\repos\Collections_ArrayList\Collections_ArrayList\bin\Debug\Collections_ArrayList.exe
+C:\Users\urooj\source\repos\Collections_ArrayList\Collections_ArrayList\bin\Debug\Collections_ArrayList.pdb
+C:\Users\urooj\source\repos\Collections_ArrayList\Collections_ArrayList\obj\Debug\Collections_ArrayList.csproj.AssemblyReference.cache
+C:\Users\urooj\source\repos\Collections_ArrayList\Collections_ArrayList\obj\Debug\Collections_ArrayList.csproj.CoreCompileInputs.cache
+C:\Users\urooj\source\repos\Collections_ArrayList\Collections_ArrayList\obj\Debug\Collections_ArrayList.exe
+C:\Users\urooj\source\repos\Collections_ArrayList\Collections_ArrayList\obj\Debug\Collections_ArrayList.pdb

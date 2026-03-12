@@ -1,0 +1,20 @@
+C:\Users\urooj\source\repos\List and Combo\List and Combo\bin\Debug\List and Combo.exe.config
+C:\Users\urooj\source\repos\List and Combo\List and Combo\bin\Debug\List and Combo.exe
+C:\Users\urooj\source\repos\List and Combo\List and Combo\bin\Debug\List and Combo.pdb
+C:\Users\urooj\source\repos\List and Combo\List and Combo\obj\Debug\List and Combo.csproj.AssemblyReference.cache
+C:\Users\urooj\source\repos\List and Combo\List and Combo\obj\Debug\List_and_Combo.Form1.resources
+C:\Users\urooj\source\repos\List and Combo\List and Combo\obj\Debug\List_and_Combo.Properties.Resources.resources
+C:\Users\urooj\source\repos\List and Combo\List and Combo\obj\Debug\List and Combo.csproj.GenerateResource.cache
+C:\Users\urooj\source\repos\List and Combo\List and Combo\obj\Debug\List and Combo.csproj.CoreCompileInputs.cache
+C:\Users\urooj\source\repos\List and Combo\List and Combo\obj\Debug\List and Combo.exe
+C:\Users\urooj\source\repos\List and Combo\List and Combo\obj\Debug\List and Combo.pdb
+C:\Users\urooj\Desktop\C# (2307C1)\List and Combo\List and Combo\bin\Debug\List and Combo.exe.config
+C:\Users\urooj\Desktop\C# (2307C1)\List and Combo\List and Combo\bin\Debug\List and Combo.exe
+C:\Users\urooj\Desktop\C# (2307C1)\List and Combo\List and Combo\bin\Debug\List and Combo.pdb
+C:\Users\urooj\Desktop\C# (2307C1)\List and Combo\List and Combo\obj\Debug\List and Combo.csproj.AssemblyReference.cache
+C:\Users\urooj\Desktop\C# (2307C1)\List and Combo\List and Combo\obj\Debug\List_and_Combo.Form1.resources
+C:\Users\urooj\Desktop\C# (2307C1)\List and Combo\List and Combo\obj\Debug\List_and_Combo.Properties.Resources.resources
+C:\Users\urooj\Desktop\C# (2307C1)\List and Combo\List and Combo\obj\Debug\List and Combo.csproj.GenerateResource.cache
+C:\Users\urooj\Desktop\C# (2307C1)\List and Combo\List and Combo\obj\Debug\List and Combo.csproj.CoreCompileInputs.cache
+C:\Users\urooj\Desktop\C# (2307C1)\List and Combo\List and Combo\obj\Debug\List and Combo.exe
+C:\Users\urooj\Desktop\C# (2307C1)\List and Combo\List and Combo\obj\Debug\List and Combo.pdb

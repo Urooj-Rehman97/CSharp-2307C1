@@ -1,0 +1,11 @@
+C:\Users\urooj\source\repos\Link_Label\Link_Label\bin\Debug\Link_Label.exe.config
+C:\Users\urooj\source\repos\Link_Label\Link_Label\bin\Debug\Link_Label.exe
+C:\Users\urooj\source\repos\Link_Label\Link_Label\bin\Debug\Link_Label.pdb
+C:\Users\urooj\source\repos\Link_Label\Link_Label\obj\Debug\Link_Label.csproj.AssemblyReference.cache
+C:\Users\urooj\source\repos\Link_Label\Link_Label\obj\Debug\Link_Label.Form1.resources
+C:\Users\urooj\source\repos\Link_Label\Link_Label\obj\Debug\Link_Label.Properties.Resources.resources
+C:\Users\urooj\source\repos\Link_Label\Link_Label\obj\Debug\Link_Label.csproj.GenerateResource.cache
+C:\Users\urooj\source\repos\Link_Label\Link_Label\obj\Debug\Link_Label.csproj.CoreCompileInputs.cache
+C:\Users\urooj\source\repos\Link_Label\Link_Label\obj\Debug\Link_Label.exe
+C:\Users\urooj\source\repos\Link_Label\Link_Label\obj\Debug\Link_Label.pdb
+C:\Users\urooj\source\repos\Link_Label\Link_Label\obj\Debug\Link_Label.Form2.resources

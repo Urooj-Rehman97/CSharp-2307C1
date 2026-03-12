@@ -1,0 +1,7 @@
+C:\Users\urooj\source\repos\Methods and Functions\Methods and Functions\bin\Debug\Methods and Functions.exe.config
+C:\Users\urooj\source\repos\Methods and Functions\Methods and Functions\bin\Debug\Methods and Functions.exe
+C:\Users\urooj\source\repos\Methods and Functions\Methods and Functions\bin\Debug\Methods and Functions.pdb
+C:\Users\urooj\source\repos\Methods and Functions\Methods and Functions\obj\Debug\Methods and Functions.csproj.AssemblyReference.cache
+C:\Users\urooj\source\repos\Methods and Functions\Methods and Functions\obj\Debug\Methods and Functions.csproj.CoreCompileInputs.cache
+C:\Users\urooj\source\repos\Methods and Functions\Methods and Functions\obj\Debug\Methods and Functions.exe
+C:\Users\urooj\source\repos\Methods and Functions\Methods and Functions\obj\Debug\Methods and Functions.pdb

@@ -1,0 +1,11 @@
+C:\Users\urooj\source\repos\Abstraction\Abstraction\bin\Debug\Abstraction.exe.config
+C:\Users\urooj\source\repos\Abstraction\Abstraction\bin\Debug\Abstraction.exe
+C:\Users\urooj\source\repos\Abstraction\Abstraction\bin\Debug\Abstraction.pdb
+C:\Users\urooj\source\repos\Abstraction\Abstraction\obj\Debug\Abstraction.csproj.AssemblyReference.cache
+C:\Users\urooj\source\repos\Abstraction\Abstraction\obj\Debug\Abstraction.csproj.CoreCompileInputs.cache
+C:\Users\urooj\source\repos\Abstraction\Abstraction\obj\Debug\Abstraction.exe
+C:\Users\urooj\source\repos\Abstraction\Abstraction\obj\Debug\Abstraction.pdb
+C:\Users\urooj\Desktop\HDSE-I(ACCP PRIME 2.0)\C# Lectures\C# (2307C1)\Abstraction\Abstraction\obj\Debug\Abstraction.csproj.AssemblyReference.cache
+C:\Users\urooj\Desktop\HDSE-I(ACCP PRIME 2.0)\C# Lectures\C# (2307C1)\Abstraction\Abstraction\obj\Debug\Abstraction.csproj.CoreCompileInputs.cache
+C:\Users\urooj\Desktop\HDSE-I(ACCP PRIME 2.0)\C# Lectures\C# (2307C1)\Abstraction\Abstraction\obj\Debug\Abstraction.exe
+C:\Users\urooj\Desktop\HDSE-I(ACCP PRIME 2.0)\C# Lectures\C# (2307C1)\Abstraction\Abstraction\obj\Debug\Abstraction.pdb

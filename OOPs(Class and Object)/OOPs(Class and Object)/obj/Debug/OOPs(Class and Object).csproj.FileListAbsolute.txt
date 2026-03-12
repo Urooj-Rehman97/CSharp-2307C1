@@ -1,0 +1,7 @@
+C:\Users\urooj\source\repos\OOPs(Class and Object)\OOPs(Class and Object)\bin\Debug\OOPs(Class and Object).exe.config
+C:\Users\urooj\source\repos\OOPs(Class and Object)\OOPs(Class and Object)\bin\Debug\OOPs(Class and Object).exe
+C:\Users\urooj\source\repos\OOPs(Class and Object)\OOPs(Class and Object)\bin\Debug\OOPs(Class and Object).pdb
+C:\Users\urooj\source\repos\OOPs(Class and Object)\OOPs(Class and Object)\obj\Debug\OOPs(Class and Object).csproj.AssemblyReference.cache
+C:\Users\urooj\source\repos\OOPs(Class and Object)\OOPs(Class and Object)\obj\Debug\OOPs(Class and Object).csproj.CoreCompileInputs.cache
+C:\Users\urooj\source\repos\OOPs(Class and Object)\OOPs(Class and Object)\obj\Debug\OOPs(Class and Object).exe
+C:\Users\urooj\source\repos\OOPs(Class and Object)\OOPs(Class and Object)\obj\Debug\OOPs(Class and Object).pdb
